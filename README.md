@@ -78,12 +78,12 @@ I'm focused on learning by building real-world projects and gradually developing
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anis1608&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shivamjaiswal-data&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anis1608&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anis1608&theme=tokyonight&hide_border=true&background=00000000" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivamjaiswal-data&theme=tokyonight&hide_border=true&background=00000000" />
 </p>
 
 ---
