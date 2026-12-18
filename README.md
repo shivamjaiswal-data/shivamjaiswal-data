@@ -75,41 +75,19 @@ I'm focused on learning by building real-world projects and gradually developing
 
 ---
 
-# 📊 My Learning Journey
+## 📊 GitHub Analytics
 
-```text
-                    DATA ANALYTICS JOURNEY
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anis1608&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anis1608&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
+</p>
 
-       Python
-          │
-          ▼
-       NumPy
-          │
-          ▼
-       Pandas
-          │
-          ▼
-       Excel ──────────────┐
-          │                │
-          ▼                ▼
-        SQL             Statistics
-          │                │
-          └───────┬────────┘
-                  ▼
-             Data Cleaning
-                  │
-                  ▼
-            Data Visualization
-                  │
-                  ▼
-               Power BI
-                  │
-                  ▼
-          Real-World Projects
-                  │
-                  ▼
-            🚀 DATA ANALYST
-```
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anis1608&theme=tokyonight&hide_border=true&background=00000000" />
+</p>
+
+---
+
 
 Contribution Graph:
 <div align="center"> <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/> </div>
