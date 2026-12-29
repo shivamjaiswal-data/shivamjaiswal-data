@@ -19,7 +19,6 @@ I'm focused on learning by building real-world projects and gradually developing
 - 📈 Exploring **Power BI & Data Visualization**
 - 📑 Working with **Excel for Data Analysis**
 - 🧠 Currently improving my **Statistics & Analytical Thinking**
-- 💡 Interested in turning data into actionable business insights
 - 🎯 Goal: **Become a skilled Data Analyst**
 
 ---
